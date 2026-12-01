@@ -29,7 +29,7 @@
     "globals": "^17.7.0",
     "jsdom": "^29.1.1",
     "postcss-inline-svg": "^6.0.0",
-    "postcss-nesting": "^14.0.0",
+    "postcss-nesting": "^14.0.3",
     "prettier": "^3.9.4",
     "prettier-plugin-svelte": "^4.1.1",
     "rollup-plugin-license": "^3.7.1",
